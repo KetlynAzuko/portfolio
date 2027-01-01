@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Ketlyn Nascimento, estudante de Análise e Desenvolvimento de Sistemas.">
+  <meta name="theme-color" content="#101827">
+  <title>Ketlyn Nascimento | Portfólio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --ink: #182235;
+      --muted: #65738a;
+      --navy: #101827;
+      --accent: #55d6c2;
+      --accent-dark: #087f78;
+      --card: #ffffff;
+    }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body { background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .navbar { background: rgba(16, 24, 39, .97); }
+    .navbar-brand { font-weight: 700; letter-spacing: .2px; }
+    .nav-link { color: #e7edf5 !important; }
+    .nav-link:hover, .nav-link:focus { color: var(--accent) !important; }
+    .hero { background: radial-gradient(circle at 85% 20%, #263b55 0, transparent 32%), var(--navy); color: #fff; padding: 6rem 0 5rem; }
+    .eyebrow { color: var(--accent); font-size: .82rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    .hero h1 { font-size: clamp(2.35rem, 5vw, 4.2rem); font-weight: 800; line-height: 1.08; }
+    .hero p { color: #c5d0df; max-width: 680px; font-size: 1.08rem; }
+    .avatar { width: 170px; height: 170px; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; background: linear-gradient(145deg, #28435b, #17283c); display: grid; place-items: center; color: var(--accent); font-size: 3rem; font-weight: 800; box-shadow: 0 18px 45px rgba(0,0,0,.22); margin: auto; }
+    .btn-accent { background: var(--accent); color: #10202b; border: 0; font-weight: 700; }
+    .btn-accent:hover { background: #7be4d3; color: #10202b; }
+    .btn-outline-light:hover { color: var(--navy); }
+    .section { padding: 5rem 0; }
+    .section-kicker { color: var(--accent-dark); font-weight: 700; font-size: .8rem; letter-spacing: .13em; text-transform: uppercase; }
+    .section-title { font-weight: 800; letter-spacing: -.03em; }
+    .lead-copy { color: var(--muted); line-height: 1.85; }
+    .surface { background: var(--card); border: 1px solid #e5eaf1; border-radius: 1.15rem; box-shadow: 0 12px 35px rgba(23, 43, 77, .055); }
+    .skill { display: inline-flex; align-items: center; gap: .45rem; background: #eaf7f5; color: #126a65; border: 1px solid #d5efeb; border-radius: 999px; padding: .55rem .85rem; font-size: .9rem; font-weight: 650; margin: .25rem .25rem .25rem 0; }
+    .project-card { height: 100%; transition: transform .2s ease, box-shadow .2s ease; }
+    .project-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(23,43,77,.10); }
+    .project-icon { width: 48px; height: 48px; display: grid; place-items: center; background: #eaf7f5; color: var(--accent-dark); border-radius: 13px; font-size: 1.35rem; }
+    .project-card p, .small-muted { color: var(--muted); }
+    .contact-link { color: var(--ink); text-decoration: none; overflow-wrap: anywhere; }
+    .contact-link:hover { color: var(--accent-dark); }
+    footer { background: var(--navy); color: #c5d0df; }
+    footer a { color: #fff; text-decoration: none; }
+    footer a:hover { color: var(--accent); }
+    #back-to-top { display: none; z-index: 1000; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio">Ketlyn Nascimento<span style="color:var(--accent)">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-8 order-2 order-lg-1">
+            <div class="eyebrow mb-3">Portfólio • Tecnologia e desenvolvimento</div>
+            <h1>Olá, eu sou<br><span style="color:var(--accent)">Ketlyn Nascimento.</span></h1>
+            <p class="mt-4">Estudante de Análise e Desenvolvimento de Sistemas, construindo minha trajetória na tecnologia e desenvolvendo conhecimentos em programação e aplicações web.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-accent btn-lg px-4" href="#projetos">Conheça meus projetos</a>
+              <a class="btn btn-outline-light btn-lg px-4" href="#contato">Entre em contato</a>
+            </div>
+          </div>
+          <div class="col-lg-4 order-1 order-lg-2 text-center">
+            <div class="avatar" role="img" aria-label="Iniciais KN">KN</div>
+            <p class="small mt-3 mb-0" style="color:#aebed0">Estudante de ADS</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-4">
+            <div class="section-kicker mb-2">Quem sou</div>
+            <h2 class="section-title display-6">Sobre mim</h2>
+          </div>
+          <div class="col-lg-8">
+            <div class="surface p-4 p-md-5">
+              <p class="lead-copy mb-3">Sou estudante de Análise e Desenvolvimento de Sistemas, interessada em tecnologia e em compreender como a programação e o desenvolvimento web podem transformar ideias em soluções práticas.</p>
+              <p class="lead-copy mb-3">Atualmente, estou desenvolvendo meus conhecimentos em lógica de programação, HTML, CSS, JavaScript e fundamentos da tecnologia da informação. Busco aprimorar minhas habilidades por meio dos estudos e de projetos práticos.</p>
+              <p class="lead-copy mb-0">Sou dedicada, curiosa e comprometida com o aprendizado contínuo. Meu objetivo é conquistar uma oportunidade na área de tecnologia para aplicar meus conhecimentos, adquirir experiência e evoluir profissionalmente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pt-0" id="habilidades">
+      <div class="container">
+        <div class="section-kicker mb-2">Conhecimentos</div>
+        <h2 class="section-title display-6 mb-4">Habilidades em desenvolvimento</h2>
+        <div class="surface p-4 p-md-5">
+          <p class="small-muted mb-3">Tecnologias e fundamentos que fazem parte dos meus estudos atualmente:</p>
+          <div>
+            <span class="skill"><i class="bi bi-filetype-html"></i> HTML</span>
+            <span class="skill"><i class="bi bi-filetype-css"></i> CSS</span>
+            <span class="skill"><i class="bi bi-filetype-js"></i> JavaScript</span>
+            <span class="skill"><i class="bi bi-bootstrap"></i> Bootstrap</span>
+            <span class="skill"><i class="bi bi-code-slash"></i> Lógica de programação</span>
+            <span class="skill"><i class="bi bi-pc-display"></i> Fundamentos de TI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white" id="projetos">
+      <div class="container">
+        <div class="section-kicker mb-2">Prática e aprendizado</div>
+        <h2 class="section-title display-6 mb-2">Projetos</h2>
+        <p class="small-muted mb-4">Espaço para apresentar meus trabalhos acadêmicos e projetos pessoais.</p>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="surface project-card p-4">
+              <div class="project-icon mb-3"><i class="bi bi-window"></i></div>
+              <h3 class="h5 fw-bold">Portfólio pessoal</h3>
+              <p class="mb-3">Página desenvolvida para apresentar minha trajetória, meus conhecimentos e meus projetos utilizando HTML, CSS, Bootstrap e JavaScript.</p>
+              <span class="badge text-bg-light border">HTML</span>
+              <span class="badge text-bg-light border">CSS</span>
+              <span class="badge text-bg-light border">Bootstrap</span>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="surface project-card p-4">
+              <div class="project-icon mb-3"><i class="bi bi-cart3"></i></div>
+              <h3 class="h5 fw-bold">Estudos de e-commerce</h3>
+              <p class="mb-3">Estudo acadêmico de funcionalidades de uma loja virtual, com foco na lógica e nos métodos de interação de um carrinho de compras.</p>
+              <span class="badge text-bg-light border">JavaScript</span>
+              <span class="badge text-bg-light border">Front-end</span>
+              <div class="small text-secondary mt-3">Estudo acadêmico</div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="surface project-card p-4">
+              <div class="project-icon mb-3"><i class="bi bi-lightbulb"></i></div>
+              <h3 class="h5 fw-bold">Próximos projetos</h3>
+              <p class="mb-3">Novos exercícios e aplicações serão adicionados aqui conforme eu avançar nos estudos e desenvolver novas soluções.</p>
+              <span class="badge text-bg-light border">Em desenvolvimento</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="section-kicker mb-2">Vamos conversar</div>
+            <h2 class="section-title display-6 mb-3">Contato</h2>
+            <p class="lead-copy">Estou aberta a oportunidades de estágio e posições de nível júnior, além de conexões e trocas de conhecimento na área de tecnologia.</p>
+            <div class="d-flex flex-column gap-3 mt-4">
+              <a class="contact-link" href="mailto:ketlynaldivanya@gmail.com"><i class="bi bi-envelope me-2"></i>ketlynaldivanya@gmail.com</a>
+              <a class="contact-link" href="https://www.linkedin.com/in/ketlyn-souza-1405b91ba/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin me-2"></i>LinkedIn</a>
+              <a class="contact-link" href="https://github.com/KetlynAzuko" target="_blank" rel="noopener noreferrer"><i class="bi bi-github me-2"></i>GitHub</a>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="surface p-4 p-md-5">
+              <h3 class="h5 fw-bold mb-3">Envie uma mensagem</h3>
+              <form id="form-contato">
+                <div class="mb-3">
+                  <label for="nome" class="form-label">Nome</label>
+                  <input type="text" class="form-control" id="nome" name="nome" autocomplete="name" required>
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">E-mail</label>
+                  <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div class="mb-3">
+                  <label for="mensagem" class="form-label">Mensagem</label>
+                  <textarea class="form-control" id="mensagem" name="mensagem" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-accent px-4">Preparar e-mail <i class="bi bi-arrow-right ms-1"></i></button>
+                <p class="small-muted small mt-3 mb-0">Ao clicar, seu aplicativo de e-mail será aberto com a mensagem preenchida. O envio ainda precisará ser confirmado por você.</p>
+                <p id="form-status" class="small mt-2 mb-0" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <p class="mb-0 small">© <span id="ano"></span> Ketlyn Nascimento. Desenvolvido com dedicação.</p>
+      <div class="d-flex gap-3 fs-5">
+        <a href="https://github.com/KetlynAzuko" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/ketlyn-souza-1405b91ba/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="mailto:ketlynaldivanya@gmail.com" aria-label="E-mail"><i class="bi bi-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="btn btn-accent rounded-circle position-fixed bottom-0 end-0 m-4" type="button" aria-label="Voltar ao topo">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById("ano").textContent = new Date().getFullYear();
+
+    const botaoTopo = document.getElementById("back-to-top");
+    window.addEventListener("scroll", () => {
+      botaoTopo.style.display = window.scrollY > 300 ? "inline-grid" : "none";
+    });
+    botaoTopo.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("form-contato").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const nome = document.getElementById("nome").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const mensagem = document.getElementById("mensagem").value.trim();
+      const assunto = encodeURIComponent("Contato pelo portfólio");
+      const corpo = encodeURIComponent(`Nome: ${nome}\nE-mail: ${email}\n\nMensagem:\n${mensagem}`);
+      document.getElementById("form-status").textContent = "Abrindo seu aplicativo de e-mail...";
+      window.location.href = `mailto:ketlynaldivanya@gmail.com?subject=${assunto}&body=${corpo}`;
+    });
+  </script>
+</body>
+</html>
